@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookkeeping App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 id="head">Easy Bookkeeping app for small businesses</h1>
+    <main>
+      <div>
+        <table>
+          <div>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Description</th>
+                <th>Debit</th>
+                <th>Credit</th>
+                <th>Amount</th>
+              </tr>
+            </thead>
+          </div>
+          <tbody>
+            <tr>
+              <td><input type="date" /></td>
+              <td><input type="text" /></td>
+              <td>
+                <select>
+                  <option value="Cash">Cash</option>
+                  <option value="Bank">Bank</option>
+                  <option value="inventory">inventory</option>
+                </select>
+              </td>
+              <td>
+                <select>
+                  <option value="Capital">Capital</option>
+                  <option value="Cash">Cash</option>
+                  <option value="Bank">Bank</option>
+                </select>
+              </td>
+              <td><input type="number" /></td>
+              <td><button type="button">Post</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </body>
+</html>
